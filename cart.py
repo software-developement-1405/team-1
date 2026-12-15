@@ -31,3 +31,6 @@ def apply_coupon_code(total, code):
     return total
 
 
+def remove_item(cart, name):
+    cart.pop(name, None)
+    return cart
