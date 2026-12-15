@@ -21,6 +21,8 @@ def cheapest_price(prices):
     return min(prices.values())
 
 
+def is_empty(cart):
+    return len(cart) == 0
 def most_expensive_item(cart, prices):
     if not cart:
         return None
