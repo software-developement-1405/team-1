@@ -21,6 +21,16 @@ def cheapest_price(prices):
     return min(prices.values())
 
 
+def apply_coupon_code(total, code):
+    if code == "OFF10":
+        return round(total * 0.90, 2)
+
+    elif code == "OFF20":
+        return round(total * 0.80, 2)
+
+    return total
+
+
 def shipping_cost(total):
     if total < 50:
         return 4.99
