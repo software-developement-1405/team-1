@@ -19,3 +19,7 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+
+
+def is_empty(cart):
+    return len(cart) == 0
