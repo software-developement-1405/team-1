@@ -12,6 +12,10 @@ def test_existing():
 # def test_remove_item():
 #     assert remove_item({"pen": 2, "book": 1}, "pen") == {"book": 1}
 
+def test_most_expensive_item():
+    assert most_expensive_item({"pen": 2, "book": 1}, {"pen": 1.5, "book": 12.0}) == "book"
+    assert most_expensive_item({}, {}) is None
+
 
 if __name__ == "__main__":
     # every test_* function in this file runs here

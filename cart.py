@@ -19,3 +19,10 @@ def item_count(cart):
 
 def cheapest_price(prices):
     return min(prices.values())
+
+
+def most_expensive_item(cart, prices):
+    if not cart:
+        return None
+
+    return max(cart, key=lambda name: prices[name])
