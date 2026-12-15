@@ -16,6 +16,9 @@ def test_most_expensive_item():
     assert most_expensive_item({"pen": 2, "book": 1}, {"pen": 1.5, "book": 12.0}) == "book"
     assert most_expensive_item({}, {}) is None
 
+def test_remove_item():
+    assert remove_item({"pen": 2, "book": 1}, "pen") == {"book": 1}
+    assert remove_item({"book": 1}, "pen") == {"book": 1}
 
 if __name__ == "__main__":
     # every test_* function in this file runs here
@@ -23,3 +26,4 @@ if __name__ == "__main__":
         if name.startswith("test_") and callable(fn):
             fn()
     print("OK")
+

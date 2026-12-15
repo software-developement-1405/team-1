@@ -26,3 +26,6 @@ def most_expensive_item(cart, prices):
         return None
 
     return max(cart, key=lambda name: prices[name])
+def remove_item(cart, name):
+    cart.pop(name, None)
+    return cart
