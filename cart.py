@@ -26,6 +26,21 @@ def most_expensive_item(cart, prices):
         return None
 
     return max(cart, key=lambda name: prices[name])
+def apply_coupon_code(total, code):
+    if code == "OFF10":
+        return round(total * 0.90, 2)
+
+    elif code == "OFF20":
+        return round(total * 0.80, 2)
+
+    return total
+
+
+def shipping_cost(total):
+    if total < 50:
+        return 4.99
+
+    return 0
 def remove_item(cart, name):
     cart.pop(name, None)
     return cart
