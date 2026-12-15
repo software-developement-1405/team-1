@@ -21,6 +21,11 @@ def cheapest_price(prices):
     return min(prices.values())
 
 
+def most_expensive_item(cart, prices):
+    if not cart:
+        return None
+
+    return max(cart, key=lambda name: prices[name])
 def apply_coupon_code(total, code):
     if code == "OFF10":
         return round(total * 0.90, 2)
