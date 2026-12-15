@@ -31,6 +31,11 @@ def apply_coupon_code(total, code):
     return total
 
 
+def shipping_cost(total):
+    if total < 50:
+        return 4.99
+
+    return 0
 def remove_item(cart, name):
     cart.pop(name, None)
     return cart
