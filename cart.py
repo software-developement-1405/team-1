@@ -26,3 +26,6 @@ def shipping_cost(total):
         return 4.99
 
     return 0
+def remove_item(cart, name):
+    cart.pop(name, None)
+    return cart
