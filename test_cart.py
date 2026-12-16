@@ -19,3 +19,10 @@ if __name__ == "__main__":
         if name.startswith("test_") and callable(fn):
             fn()
     print("OK")
+
+
+def test_format_receipt():
+    assert format_receipt(
+        {"pen": 2},
+        {"pen": 1.5}
+    ) == "pen x 2 = 3.0\nTotal: 3.0"
