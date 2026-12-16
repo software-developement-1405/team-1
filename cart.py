@@ -49,3 +49,8 @@ def remove_item(cart, name):
 
 def price_with_vat(total, rate=0.2):
     return round(total * (1 + rate), 2)
+
+
+def clear_cart(cart):
+    cart.clear()
+    return cart
