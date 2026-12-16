@@ -31,6 +31,12 @@ def test_apply_coupon_code():
     assert apply_coupon_code(200, "OFF20") == 160.0
     assert apply_coupon_code(200, "INVALID") == 200
 
+
+def test_price_with_vat():
+    assert price_with_vat(100) == 120.0
+    assert price_with_vat(50, 0.1) == 55.0
+
+
 if __name__ == "__main__":
     # every test_* function in this file runs here
     for name, fn in list(globals().items()):
