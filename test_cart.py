@@ -41,11 +41,19 @@ def test_clear_cart():
     c = clear_cart({"pen": 1})
     assert c == {} and is_empty(c)
 
+    
+def test_format_receipt():
+    assert format_receipt(
+        {"pen": 2},
+        {"pen": 1.5}
+    ) == "pen x 2 = 3.0\nTotal: 3.0"
+    
 if __name__ == "__main__":
     # every test_* function in this file runs here
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
             fn()
     print("OK")
+
 
     

@@ -21,6 +21,15 @@ def cheapest_price(prices):
     return min(prices.values())
 
 
+def format_receipt(cart, prices):
+    lines = [
+        "%s x %d = %s" % (name, qty, round(prices[name] * qty, 2))
+        for name, qty in cart.items()
+    ]
+
+    lines.append("Total: %s" % total_price(cart, prices))
+
+    return "\n".join(lines)
 def is_empty(cart):
     return len(cart) == 0
 def most_expensive_item(cart, prices):
