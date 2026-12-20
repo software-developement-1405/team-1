@@ -47,6 +47,18 @@ def test_format_receipt():
         {"pen": 2},
         {"pen": 1.5}
     ) == "pen x 2 = 3.0\nTotal: 3.0"
+
+def is_adult(age):
+    return age >= 18
+def shipping_cost(total):
+    if total >= 50:
+        return 0
+    return 4.99
+def final_price(price, discount_percent):
+    return round(price * (1 - discount_percent / 100), 2)
+def total_price(cart, prices):
+    return sum(prices[item] * qty for item, qty in cart.items())
+
     
 if __name__ == "__main__":
     # every test_* function in this file runs here
