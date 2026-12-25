@@ -29,3 +29,15 @@ def test_final_price():
     assert final_price(100, 0) == 100.0
     assert final_price(100, 100) == 0.0
     assert final_price(0, 20) == 0.0
+
+def test_total_price_three_pencils():
+
+    # Arrange
+    cart = {"pencil": 3}
+    prices = {"pencil": 2.0}
+
+    # Act
+    result = total_price(cart, prices)
+
+    # Assert
+    assert result == 6.0
