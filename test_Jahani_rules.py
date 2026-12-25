@@ -2,7 +2,11 @@ from Jahani_rules import *
 
 
 def test_shipping_cost():
-    assert shipping_cost(30) == 4.99
+    assert shipping_cost(30) == 4.99   # normal
+    assert shipping_cost(100) == 0   # normal
+    assert shipping_cost(50) == 0   # boundary: exactly 50
+    assert shipping_cost(49.99) == 4.99   # boundary: just below 50
+    assert shipping_cost(0) == 4.99   #special: zero
 
 
 def test_is_adult():
@@ -18,3 +22,10 @@ def test_cart_membership():
     assert "pen" in cart
     assert "book" in cart
     assert "milk" not in cart
+
+def test_final_price():
+    assert final_price(100, 20) == 80.0
+    assert final_price(50, 10) == 45.0
+    assert final_price(100, 0) == 100.0
+    assert final_price(100, 100) == 0.0
+    assert final_price(0, 20) == 0.0
