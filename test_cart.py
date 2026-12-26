@@ -6,8 +6,8 @@ def test_existing():
     assert total_price({"pen": 2}, {"pen": 1.5}) == 3.0
     assert item_count({"pen": 2, "book": 1}) == 3
     assert cheapest_price({"pen": 1.5, "book": 12.0}) == 1.5
-    assert is_empty({}) is True
-    assert is_empty({"pen": 1}) is False
+    assert is_empty({}) is True       # empty cart
+    assert is_empty({"pen": 1}) is False      # cart with one item 
 
 
 # Add one test function per story below, for example:
