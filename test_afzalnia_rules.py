@@ -51,7 +51,7 @@ def test_cheapest_price():
     assert result == 0.5 # assert
 
 def test_checkout_flow():
-
+    """Test a checkout flow with a discount and free shipping."""
     total = total_price({"book": 5}, {"book": 15.0}) #check workflow
 
     total = final_price(total, 20)
