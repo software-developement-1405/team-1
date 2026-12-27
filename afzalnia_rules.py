@@ -29,7 +29,6 @@ def total_price(cart, prices):
 
 
 def late_fee(days):
-    """Return the late fee in euros: 1 euro per day, at most 10 euros."""
     return min(days, 10)
 
 def cheapest_price(prices):
