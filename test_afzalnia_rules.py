@@ -52,7 +52,7 @@ def test_cheapest_price():
 
 def test_checkout_flow():
 
-    total = total_price({"book": 5}, {"book": 15.0})
+    total = total_price({"book": 5}, {"book": 15.0}) #check workflow
 
     total = final_price(total, 20)
 
