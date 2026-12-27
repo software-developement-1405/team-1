@@ -42,6 +42,13 @@ def test_total_price_three_pencils():
     # Assert
     assert result == 6.0
 
+def test_cheapest_price():
+    pen = 1.5
+    book = 12.0
+    pencil = 0.5
+    prices = {"pen": pen, "book": book, "pencil": pencil} # Arrange
+    result = cheapest_price(prices) # Act
+    assert result == 0.5 # assert
 
 def test_checkout_flow():
 
